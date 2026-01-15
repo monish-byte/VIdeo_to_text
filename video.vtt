@@ -1,0 +1,704 @@
+WEBVTT
+
+00:00.000 --> 00:15.000
+This is not electricity. You can't see electricity, you can only see its effects, such as light, heat, motion, magnetic fields, very expensive bills and electric arcs.
+
+00:15.000 --> 00:22.000
+Take this simple circuit with a battery, a switch, a lamp and a wire connecting them all together.
+
+00:22.000 --> 00:29.000
+The battery is adding energy to the circuit and the lamp is removing this, transforming it into light and heat.
+
+00:29.000 --> 00:42.000
+We can flip the switch to control this. What's happening is tiny particles called electrons are moving through the wire from the battery's negative terminal through the lamp and into the positive terminal.
+
+00:42.000 --> 00:47.000
+They actually move a very small distance, but I'll explain that in just a moment.
+
+00:47.000 --> 00:52.000
+Many of us were told that electricity flows from the positive to the negative.
+
+00:52.000 --> 00:59.000
+That's because long ago, Benjamin Franklin theorized that electricity was an invisible fluid.
+
+00:59.000 --> 01:03.000
+He rubbed a glass rod with a cloth, which then gave him a shock.
+
+01:03.000 --> 01:12.000
+He believed the cloth was adding more of this fluid, making it positive, or the person touching it had less, which made them negative.
+
+01:12.000 --> 01:17.000
+So he assumed that electricity flowed from positive to negative.
+
+01:17.000 --> 01:23.000
+Schools then taught this information, many still do, and we call this conventional current.
+
+01:23.000 --> 01:32.000
+Some years later, Joseph Thompson experimented with a cathode ray tube, a device with two metal plates in a vacuum.
+
+01:32.000 --> 01:39.000
+When powered, a strange ray appeared, and it oddly traveled from the negative to the positive side.
+
+01:39.000 --> 01:44.000
+He observed that a magnetic field influenced the ray's direction.
+
+01:44.000 --> 01:54.000
+He also noticed that when passed between electrically charged plates, it deflected in the electric field between them towards the positive side.
+
+01:54.000 --> 01:59.000
+As we know, like charges repel, and opposites attract.
+
+01:59.000 --> 02:06.000
+So the beam must be made of tiny particles with a negative charge that moves from negative to the positive.
+
+02:06.000 --> 02:11.000
+He called these particles an electron, and we call this electron flow.
+
+02:11.000 --> 02:15.000
+Unfortunately, Benjamin Franklin had guessed incorrectly.
+
+02:15.000 --> 02:22.000
+The cloth was removing electrons from the glass rod, and they were moving from the person to the rod.
+
+02:22.000 --> 02:29.000
+The common analogy is that the battery is like a pump, providing the pressure to push the current through the circuit.
+
+02:29.000 --> 02:33.000
+We measure this electrical pressure in the unit of volts.
+
+02:33.000 --> 02:40.000
+For example, this battery is rated to provide 1.5 volts, and this one is rated for 9 volts.
+
+02:40.000 --> 02:45.000
+The water flowing through the pipe is similar to the electrons flowing through the wires.
+
+02:45.000 --> 02:52.000
+We measure the flow rate in quantity per time, and we measure the current in amperes, or just amps.
+
+02:52.000 --> 03:04.000
+1 amp is equal to 1 coulomb per second, which means that if 1 amp was flowing through this wire, then we would have 1 coulomb of charge per second passing this point.
+
+03:04.000 --> 03:11.000
+An experiment by Robert Millican calculated the charge of an electron, which is a tiny number.
+
+03:11.000 --> 03:22.000
+But from that, we can calculate how many electrons are flowing, and we see that 1 amp is equal to around 6.2 quintillion electrons per second.
+
+03:22.000 --> 03:25.000
+So we just say 1 amp to make it easier.
+
+03:25.000 --> 03:28.000
+The lamp is adding resistance to the circuit.
+
+03:28.000 --> 03:36.000
+Similar to a section of thin pipe, limiting how much water can flow, we measure the resistance in the unit of ohms.
+
+03:36.000 --> 03:45.000
+So the voltage is the pushing force, which moves the electrons, and the resistance makes it difficult, so it limits the amount of current which can flow.
+
+03:45.000 --> 03:53.000
+But we can use Ohm's law to calculate the resistance, voltage, or current in a circuit as long as we know two values.
+
+03:53.000 --> 04:00.000
+So if we measure the current in this circuit, and we know the voltage, then we can easily calculate the resistance.
+
+04:00.000 --> 04:04.000
+From that, we can calculate how much energy is being consumed.
+
+04:04.000 --> 04:12.000
+By the way, I did make these handy mugs with all the formulas on, making it quick and easy to use. Links down below if you would like one.
+
+04:12.000 --> 04:15.000
+So where are these electrons coming from?
+
+04:15.000 --> 04:20.000
+Well, they are already in the wire, although some do come from the battery.
+
+04:20.000 --> 04:26.000
+The wire is typically made from copper, which is just a structure of many tiny copper atoms.
+
+04:26.000 --> 04:34.000
+Atoms are so small that this cubic centimeter of copper contains over 84 sextillion atoms.
+
+04:34.000 --> 04:37.000
+So this wire contains a lot more.
+
+04:37.000 --> 04:43.000
+An atom is just a collection of three particles, the electron, neutron, and proton.
+
+04:43.000 --> 04:47.000
+Different elements have different numbers of these particles.
+
+04:47.000 --> 04:51.000
+These elements are listed in the periodic table, and here we can see copper.
+
+04:52.000 --> 05:00.000
+I'm going to use the Bohr model to illustrate the atom, but some of you will be familiar with the more accurate quantum mechanics model of an atom.
+
+05:00.000 --> 05:05.000
+This is very complex and beyond this video, so we're going to use the Bohr model.
+
+05:05.000 --> 05:13.000
+This shows that the copper atom has 29 protons and 35 neutrons at the center, which forms the nucleus.
+
+05:13.000 --> 05:18.000
+It also has 29 electrons around the nucleus in different orbital shells.
+
+05:18.000 --> 05:25.000
+In the outermost valence shell, there is one electron, which is free to move around to other copper atoms.
+
+05:25.000 --> 05:30.000
+Due to ambient thermal energy, these electrons will naturally move around.
+
+05:30.000 --> 05:34.000
+They are mobile, and they move randomly in any and all directions.
+
+05:34.000 --> 05:39.000
+These mobile electrons are bouncing off of atoms and ending up roughly where they started.
+
+05:39.000 --> 05:44.000
+While some move left, some move right, so the average is zero.
+
+05:44.000 --> 05:49.000
+The electrons are negatively charged, and the protons are positively charged.
+
+05:49.000 --> 05:51.000
+Neutrons have no charge.
+
+05:51.000 --> 05:58.000
+When an electron leaves the atom, there are more protons, so it has a positive charge, and we call this an ion.
+
+05:58.000 --> 06:06.000
+The copper atoms are all sharing electrons, so inside the wire, we have the same number of electrons and protons.
+
+06:06.000 --> 06:10.000
+Therefore, it is balanced, and no charge exists inside the wire.
+
+06:10.000 --> 06:16.000
+The protons are positively charged, and their electric field lines point radially outwards,
+
+06:16.000 --> 06:21.000
+while electrons are negatively charged, and their field lines point radially inwards.
+
+06:21.000 --> 06:29.000
+The field lines of two electrons, or two protons, will repel each other, but a proton and an electron will attract.
+
+06:29.000 --> 06:38.000
+If we connect a plate to each terminal of a battery, we would have a buildup of negative charge on one side and positive charge on the other side.
+
+06:38.000 --> 06:44.000
+If you imagine that these magnets are electrons, and they are creating a neutral charge with their protons,
+
+06:44.000 --> 06:49.000
+when the battery adds an electron, it squeezes them, so the charge has increased.
+
+06:49.000 --> 06:53.000
+They only need to move a small amount for that to happen.
+
+06:53.000 --> 07:00.000
+We know that magnets can interact through their magnetic fields over a long distance, without physical contact.
+
+07:00.000 --> 07:02.000
+The same with electric charges.
+
+07:02.000 --> 07:05.000
+Their electric field lines reach out across the gap.
+
+07:05.000 --> 07:09.000
+We can see that by applying a high voltage across these two plates,
+
+07:09.000 --> 07:14.000
+the grass seeds will align with the electric field, revealing the electric field lines.
+
+07:14.000 --> 07:19.000
+By the way, these arrows indicate the direction a positive charge would move.
+
+07:19.000 --> 07:26.000
+In our case, we use electrons which are negatively charged, so they move in the opposite way of the arrow,
+
+07:26.000 --> 07:32.000
+which is a little confusing, but just remember, it moves from negative to positive.
+
+07:32.000 --> 07:38.000
+Our battery has a negatively and positively charged end, so it has an electric field.
+
+07:38.000 --> 07:43.000
+By connecting a wire, we can direct an electric field through the wire,
+
+07:43.000 --> 07:47.000
+which helps to move the electrons from the negative to the positive terminal.
+
+07:47.000 --> 07:54.000
+The electrons still move randomly, but the electric field causes them to drift towards the positive terminal.
+
+07:54.000 --> 08:00.000
+As they move together through the wire, they create a magnetic field around the wire.
+
+08:00.000 --> 08:02.000
+We can see that using some compasses.
+
+08:02.000 --> 08:07.000
+We use this to build electromagnets, and it's also used to drive electric motors.
+
+08:07.000 --> 08:10.000
+So how far do electrons move?
+
+08:10.000 --> 08:14.000
+Well, let's assume a current of one amp is flowing through this wire.
+
+08:14.000 --> 08:20.000
+We can calculate the drift speed, which is less than 0.1 millimetres per second,
+
+08:20.000 --> 08:25.000
+which means it would take a very long time to travel this small distance.
+
+08:25.000 --> 08:28.000
+But when I flip the switch, the light turns on.
+
+08:28.000 --> 08:31.000
+So how can electrons travel so slowly?
+
+08:31.000 --> 08:33.000
+If you imagine, these are electrons.
+
+08:33.000 --> 08:39.000
+When we move an electron at one end, its influence travels much further and faster.
+
+08:39.000 --> 08:43.000
+In the wire, we have an initial pulse of electric and magnetic fields
+
+08:43.000 --> 08:47.000
+propagating down the wire at close to the speed of light.
+
+08:47.000 --> 08:52.000
+Then an electric field causes the electrons to drift because of the surface charges,
+
+08:52.000 --> 08:54.000
+and we'll see that in just a moment.
+
+08:54.000 --> 08:57.000
+If I take one metre of this resistive wire,
+
+08:57.000 --> 09:01.000
+the resistance gradually increases along the length of the wire.
+
+09:01.000 --> 09:04.000
+By the way, this is different to standard copper wire.
+
+09:04.000 --> 09:09.000
+We use it in things like toasters because the large resistance creates heat.
+
+09:09.000 --> 09:12.000
+Copper wires have almost no resistance.
+
+09:12.000 --> 09:18.000
+If we apply 10 volts across the ends, the voltage gradually reduces along the wire,
+
+09:18.000 --> 09:21.000
+but the current is the same at each point.
+
+09:21.000 --> 09:26.000
+That's because the magnitude of the electric field inside the wires is the same.
+
+09:26.000 --> 09:30.000
+So something is happening when we connect the wire to the battery.
+
+09:30.000 --> 09:33.000
+The battery contains a mixture of materials,
+
+09:33.000 --> 09:37.000
+specifically selected because they produce a chemical reaction
+
+09:37.000 --> 09:42.000
+which absorbs electrons on one side and ejects electrons on the other side.
+
+09:42.000 --> 09:48.000
+Imagine that the chemical reaction pulls in an electron and forces it to one end.
+
+09:48.000 --> 09:51.000
+Each time this happens, the electric field grows
+
+09:51.000 --> 09:54.000
+and makes it harder for another electron to move across.
+
+09:54.000 --> 09:59.000
+But the chemical reaction force is so strong that it keeps moving them
+
+09:59.000 --> 10:03.000
+until the forces become equal and then it stops.
+
+10:03.000 --> 10:07.000
+If an electron leaves, the forces are unbalanced,
+
+10:07.000 --> 10:13.000
+so the chemical reaction forces another electron across to restore and maintain that balance.
+
+10:13.000 --> 10:18.000
+For me to move these magnets towards each other requires energy.
+
+10:18.000 --> 10:20.000
+They want to repel.
+
+10:20.000 --> 10:26.000
+For the chemical reaction to move this electron against the electric field also requires energy.
+
+10:26.000 --> 10:32.000
+For every coulomb of charge moved, it requires 1.5 joules of energy.
+
+10:32.000 --> 10:35.000
+That is our voltage, our electromotive force.
+
+10:35.000 --> 10:39.000
+This is the pressure the battery can provide.
+
+10:39.000 --> 10:43.000
+Other chemical reactions can provide different voltages.
+
+10:43.000 --> 10:45.000
+So, due to the chemical reaction,
+
+10:45.000 --> 10:50.000
+we therefore have a build-up of negatively charged electrons on one side
+
+10:50.000 --> 10:53.000
+and the other side has a shortage of electrons,
+
+10:53.000 --> 10:57.000
+giving us effectively a positive and negative terminal.
+
+10:57.000 --> 11:02.000
+This charge at the ends of the battery is going to create its own electric field.
+
+11:02.000 --> 11:06.000
+Remember, our piece of resistive wire has a neutral charge inside
+
+11:06.000 --> 11:09.000
+because of the balance of protons and electrons.
+
+11:09.000 --> 11:13.000
+No electric field exists and so no current flows.
+
+11:13.000 --> 11:15.000
+But when connected across a battery,
+
+11:15.000 --> 11:20.000
+the battery pushes electrons into one end and pulls them out of the other.
+
+11:20.000 --> 11:26.000
+So the build-up of charge at these terminals needs to transition from negative to positive
+
+11:26.000 --> 11:31.000
+along the length of this resistive wire, which forms a gradient of charge.
+
+11:31.000 --> 11:33.000
+The charge is on the surface of the wire.
+
+11:33.000 --> 11:35.000
+We can think of it like a ring.
+
+11:35.000 --> 11:38.000
+There are regions with higher concentrations near the battery,
+
+11:38.000 --> 11:40.000
+lower regions elsewhere,
+
+11:40.000 --> 11:44.000
+and a transition point where it flips from negative to positive.
+
+11:44.000 --> 11:47.000
+Imagine we took a disk of copper.
+
+11:47.000 --> 11:50.000
+The protons and mobile electrons are balanced.
+
+11:50.000 --> 11:53.000
+But if we added some electrons to the centre,
+
+11:53.000 --> 11:58.000
+they repel the other electrons away and they can only go as far as the surface.
+
+11:58.000 --> 12:01.000
+The charge at the centre remains balanced,
+
+12:01.000 --> 12:05.000
+so the excess charge must accumulate at the surface.
+
+12:05.000 --> 12:08.000
+If we remove some electrons from the centre,
+
+12:08.000 --> 12:10.000
+the remaining electrons have more space
+
+12:10.000 --> 12:14.000
+and they expose some of the positive charge of the protons.
+
+12:14.000 --> 12:18.000
+This effectively gives us a positively charged ring.
+
+12:18.000 --> 12:23.000
+So at the transition point, we have a positive and negatively charged ring.
+
+12:23.000 --> 12:28.000
+And on the sides, we just have two rings which are both negative or both positive,
+
+12:28.000 --> 12:31.000
+but one is slightly less charged than the other.
+
+12:31.000 --> 12:34.000
+Whenever we have a difference in charge,
+
+12:34.000 --> 12:39.000
+we have an electric field which points from the more positive to the negative.
+
+12:39.000 --> 12:45.000
+So an electron in this field will be forced towards the less negatively charged region.
+
+12:45.000 --> 12:50.000
+If you imagine it takes energy to force these repelling charges together,
+
+12:50.000 --> 12:53.000
+the energy is stored in the field between them.
+
+12:53.000 --> 12:56.000
+We can use this to move other charges.
+
+12:56.000 --> 13:01.000
+The gradient of charge creates an electric field around the entire circuit
+
+13:01.000 --> 13:03.000
+which forces the electrons to move.
+
+13:03.000 --> 13:07.000
+The energy is stored in the charge around the wires.
+
+13:07.000 --> 13:11.000
+This resistive wire is the same diameter and the same material
+
+13:11.000 --> 13:13.000
+and the current is the same at each point.
+
+13:13.000 --> 13:18.000
+So the magnitude of the electric field must also be the same,
+
+13:18.000 --> 13:21.000
+which is caused by the surface charges.
+
+13:21.000 --> 13:25.000
+In a normal circuit, the wires have almost no resistance
+
+13:25.000 --> 13:29.000
+and they are relatively thick compared to the thin wire of the lamp.
+
+13:29.000 --> 13:32.000
+The electrons are very easy to move through the copper wire,
+
+13:32.000 --> 13:36.000
+but it's very hard to move them through the thin lamp filament.
+
+13:36.000 --> 13:41.000
+So the surface charges mostly accumulate at the battery terminals
+
+13:41.000 --> 13:46.000
+and either side of the lamp filament with very little gradient needed along the copper wire.
+
+13:46.000 --> 13:52.000
+Using a multimeter, we can see nearly the full battery voltage across the lamp
+
+13:52.000 --> 13:55.000
+with only a small voltage drop along the wire.
+
+13:55.000 --> 13:58.000
+If you think about water passing through a hose,
+
+13:58.000 --> 14:03.000
+when we place our thumb over the end, we reduce the cross-sectional area
+
+14:03.000 --> 14:06.000
+so the water flows faster through this part,
+
+14:06.000 --> 14:12.000
+even though the same quantity of water flows before and after this point.
+
+14:12.000 --> 14:16.000
+The same must happen with electrons in the filament of the lamp.
+
+14:16.000 --> 14:21.000
+The electric field is stronger because of the steeper surface charge gradient
+
+14:21.000 --> 14:24.000
+and that causes a higher drift velocity.
+
+14:24.000 --> 14:29.000
+But the same quantity of electrons move, so we have the same current.
+
+14:29.000 --> 14:33.000
+We can look at the math behind that in my course where I have more time to explain this.
+
+14:33.000 --> 14:36.000
+Links down below for that if you're interested.
+
+14:36.000 --> 14:40.000
+But these electrons are going to collide with atoms in the filament
+
+14:40.000 --> 14:44.000
+and transfer their kinetic energy into the lattice.
+
+14:44.000 --> 14:49.000
+It's very difficult for the electrons to flow through, so it keeps happening.
+
+14:49.000 --> 14:53.000
+The electrons slow down, but the electric field keeps forcing them to move
+
+14:53.000 --> 14:55.000
+and they collide again and again.
+
+14:55.000 --> 14:59.000
+With each collision, the filament becomes hotter and hotter
+
+14:59.000 --> 15:04.000
+and eventually it becomes so hot that it emits visible light.
+
+15:04.000 --> 15:09.000
+Now, the circuit typically has a switch to control when current can flow through the lamp.
+
+15:09.000 --> 15:14.000
+The battery is usually already inserted and the switch is on the positive side.
+
+15:14.000 --> 15:18.000
+That means that this section becomes negatively charged
+
+15:18.000 --> 15:21.000
+and this section becomes positively charged.
+
+15:21.000 --> 15:27.000
+So we have an electric field around the wire, but not in the wire, so no current will flow.
+
+15:27.000 --> 15:31.000
+When the switch closes, some very complex interactions happen
+
+15:31.000 --> 15:35.000
+within a fraction of a second before the light fully turns on.
+
+15:35.000 --> 15:38.000
+I'm going to briefly explain what happens.
+
+15:38.000 --> 15:44.000
+When the switch closes, the charges along the face of the switch will meet and cancel out,
+
+15:44.000 --> 15:48.000
+leaving just the surface charge rings with strong opposite charges.
+
+15:48.000 --> 15:52.000
+This creates an electric field which moves an electron.
+
+15:52.000 --> 15:57.000
+As the electron approaches the positive ring, that ring becomes slightly less positive
+
+15:57.000 --> 16:01.000
+and the negative ring becomes slightly less negative.
+
+16:01.000 --> 16:05.000
+Electrons are starting to move, so a magnetic field is developing
+
+16:05.000 --> 16:09.000
+and the change in surface charge creates an electric field.
+
+16:09.000 --> 16:13.000
+The disturbance affects the immediate neighbouring sections,
+
+16:13.000 --> 16:19.000
+so the electric and magnetic fields travel like a wave down the wire in both directions,
+
+16:19.000 --> 16:24.000
+but other sections of the circuit are unaware of this change at this moment.
+
+16:24.000 --> 16:27.000
+The electric field reaches out across the gap
+
+16:27.000 --> 16:31.000
+and influences the surface charges elsewhere in the circuit,
+
+16:31.000 --> 16:35.000
+creating small disturbance waves and a tiny current here too.
+
+16:35.000 --> 16:41.000
+As these waves move along the wire, they will hit parts which cause partial reflection waves.
+
+16:41.000 --> 16:43.000
+These waves interact with other waves
+
+16:43.000 --> 16:48.000
+and they help to establish the gradient of surface charges in the electric fields
+
+16:48.000 --> 16:52.000
+which stabilises the circuit and the light eventually illuminates
+
+16:52.000 --> 16:55.000
+with a constant current flowing everywhere in the circuit.
+
+16:55.000 --> 16:58.000
+All of this happens the moment we flip the switch.
+
+16:58.000 --> 17:04.000
+The electrons move such a small distance that they can't carry the energy from the battery.
+
+17:04.000 --> 17:09.000
+It's the electric field in the wire that accelerates them to deliver the energy where needed
+
+17:09.000 --> 17:13.000
+and this electric field is due to the surface charges along the wire.
+
+17:13.000 --> 17:18.000
+It can be difficult to understand electrical engineering topics and the math behind them,
+
+17:18.000 --> 17:21.000
+but our sponsor Brilliant is where you learn by doing.
+
+17:21.000 --> 17:26.000
+There's so many new courses, but I really enjoyed their new vectors course.
+
+17:26.000 --> 17:30.000
+The graphics and interactions just made it so easy to visualise each step
+
+17:30.000 --> 17:33.000
+and there was extra help if I needed it.
+
+17:33.000 --> 17:38.000
+Brilliant has thousands of interactive lessons in math, data analysis, programming
+
+17:38.000 --> 17:43.000
+and AI, all the skills you need to become a brilliant engineer.
+
+17:43.000 --> 17:45.000
+They even have an app for on-the-go learning,
+
+17:45.000 --> 17:51.000
+making it easy to build your critical thinking skills through problem solving, not memorising.
+
+17:51.000 --> 17:56.000
+Each lesson is filled with hands-on problem solving that lets you play with concepts.
+
+17:56.000 --> 18:03.000
+I think you'll enjoy this too, so you can try everything Brilliant has to offer for free for 30 days.
+
+18:03.000 --> 18:09.000
+Just visit brilliant.org forward slash the engineering mindset or you can scan the QR code.
+
+18:09.000 --> 18:13.000
+You'll also get 20% off an annual premium subscription.
+
+18:13.000 --> 18:15.000
+Do check them out. Links down below.
+
+18:15.000 --> 18:21.000
+Hey, I'd just like to give a huge shout out to our incredible Patreon and channel members.
+
+18:21.000 --> 18:24.000
+Thank you so much for supporting us.
+
+18:24.000 --> 18:30.000
+And if you'd like to see your name here, along with priority access to our content and behind the scenes footage,
+
+18:30.000 --> 18:33.000
+links down below for how to join.
+

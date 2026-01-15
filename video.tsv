@@ -1,0 +1,235 @@
+start	end	text
+0	15000	This is not electricity. You can't see electricity, you can only see its effects, such as light, heat, motion, magnetic fields, very expensive bills and electric arcs.
+15000	22000	Take this simple circuit with a battery, a switch, a lamp and a wire connecting them all together.
+22000	29000	The battery is adding energy to the circuit and the lamp is removing this, transforming it into light and heat.
+29000	42000	We can flip the switch to control this. What's happening is tiny particles called electrons are moving through the wire from the battery's negative terminal through the lamp and into the positive terminal.
+42000	47000	They actually move a very small distance, but I'll explain that in just a moment.
+47000	52000	Many of us were told that electricity flows from the positive to the negative.
+52000	59000	That's because long ago, Benjamin Franklin theorized that electricity was an invisible fluid.
+59000	63000	He rubbed a glass rod with a cloth, which then gave him a shock.
+63000	72000	He believed the cloth was adding more of this fluid, making it positive, or the person touching it had less, which made them negative.
+72000	77000	So he assumed that electricity flowed from positive to negative.
+77000	83000	Schools then taught this information, many still do, and we call this conventional current.
+83000	92000	Some years later, Joseph Thompson experimented with a cathode ray tube, a device with two metal plates in a vacuum.
+92000	99000	When powered, a strange ray appeared, and it oddly traveled from the negative to the positive side.
+99000	104000	He observed that a magnetic field influenced the ray's direction.
+104000	114000	He also noticed that when passed between electrically charged plates, it deflected in the electric field between them towards the positive side.
+114000	119000	As we know, like charges repel, and opposites attract.
+119000	126000	So the beam must be made of tiny particles with a negative charge that moves from negative to the positive.
+126000	131000	He called these particles an electron, and we call this electron flow.
+131000	135000	Unfortunately, Benjamin Franklin had guessed incorrectly.
+135000	142000	The cloth was removing electrons from the glass rod, and they were moving from the person to the rod.
+142000	149000	The common analogy is that the battery is like a pump, providing the pressure to push the current through the circuit.
+149000	153000	We measure this electrical pressure in the unit of volts.
+153000	160000	For example, this battery is rated to provide 1.5 volts, and this one is rated for 9 volts.
+160000	165000	The water flowing through the pipe is similar to the electrons flowing through the wires.
+165000	172000	We measure the flow rate in quantity per time, and we measure the current in amperes, or just amps.
+172000	184000	1 amp is equal to 1 coulomb per second, which means that if 1 amp was flowing through this wire, then we would have 1 coulomb of charge per second passing this point.
+184000	191000	An experiment by Robert Millican calculated the charge of an electron, which is a tiny number.
+191000	202000	But from that, we can calculate how many electrons are flowing, and we see that 1 amp is equal to around 6.2 quintillion electrons per second.
+202000	205000	So we just say 1 amp to make it easier.
+205000	208000	The lamp is adding resistance to the circuit.
+208000	216000	Similar to a section of thin pipe, limiting how much water can flow, we measure the resistance in the unit of ohms.
+216000	225000	So the voltage is the pushing force, which moves the electrons, and the resistance makes it difficult, so it limits the amount of current which can flow.
+225000	233000	But we can use Ohm's law to calculate the resistance, voltage, or current in a circuit as long as we know two values.
+233000	240000	So if we measure the current in this circuit, and we know the voltage, then we can easily calculate the resistance.
+240000	244000	From that, we can calculate how much energy is being consumed.
+244000	252000	By the way, I did make these handy mugs with all the formulas on, making it quick and easy to use. Links down below if you would like one.
+252000	255000	So where are these electrons coming from?
+255000	260000	Well, they are already in the wire, although some do come from the battery.
+260000	266000	The wire is typically made from copper, which is just a structure of many tiny copper atoms.
+266000	274000	Atoms are so small that this cubic centimeter of copper contains over 84 sextillion atoms.
+274000	277000	So this wire contains a lot more.
+277000	283000	An atom is just a collection of three particles, the electron, neutron, and proton.
+283000	287000	Different elements have different numbers of these particles.
+287000	291000	These elements are listed in the periodic table, and here we can see copper.
+292000	300000	I'm going to use the Bohr model to illustrate the atom, but some of you will be familiar with the more accurate quantum mechanics model of an atom.
+300000	305000	This is very complex and beyond this video, so we're going to use the Bohr model.
+305000	313000	This shows that the copper atom has 29 protons and 35 neutrons at the center, which forms the nucleus.
+313000	318000	It also has 29 electrons around the nucleus in different orbital shells.
+318000	325000	In the outermost valence shell, there is one electron, which is free to move around to other copper atoms.
+325000	330000	Due to ambient thermal energy, these electrons will naturally move around.
+330000	334000	They are mobile, and they move randomly in any and all directions.
+334000	339000	These mobile electrons are bouncing off of atoms and ending up roughly where they started.
+339000	344000	While some move left, some move right, so the average is zero.
+344000	349000	The electrons are negatively charged, and the protons are positively charged.
+349000	351000	Neutrons have no charge.
+351000	358000	When an electron leaves the atom, there are more protons, so it has a positive charge, and we call this an ion.
+358000	366000	The copper atoms are all sharing electrons, so inside the wire, we have the same number of electrons and protons.
+366000	370000	Therefore, it is balanced, and no charge exists inside the wire.
+370000	376000	The protons are positively charged, and their electric field lines point radially outwards,
+376000	381000	while electrons are negatively charged, and their field lines point radially inwards.
+381000	389000	The field lines of two electrons, or two protons, will repel each other, but a proton and an electron will attract.
+389000	398000	If we connect a plate to each terminal of a battery, we would have a buildup of negative charge on one side and positive charge on the other side.
+398000	404000	If you imagine that these magnets are electrons, and they are creating a neutral charge with their protons,
+404000	409000	when the battery adds an electron, it squeezes them, so the charge has increased.
+409000	413000	They only need to move a small amount for that to happen.
+413000	420000	We know that magnets can interact through their magnetic fields over a long distance, without physical contact.
+420000	422000	The same with electric charges.
+422000	425000	Their electric field lines reach out across the gap.
+425000	429000	We can see that by applying a high voltage across these two plates,
+429000	434000	the grass seeds will align with the electric field, revealing the electric field lines.
+434000	439000	By the way, these arrows indicate the direction a positive charge would move.
+439000	446000	In our case, we use electrons which are negatively charged, so they move in the opposite way of the arrow,
+446000	452000	which is a little confusing, but just remember, it moves from negative to positive.
+452000	458000	Our battery has a negatively and positively charged end, so it has an electric field.
+458000	463000	By connecting a wire, we can direct an electric field through the wire,
+463000	467000	which helps to move the electrons from the negative to the positive terminal.
+467000	474000	The electrons still move randomly, but the electric field causes them to drift towards the positive terminal.
+474000	480000	As they move together through the wire, they create a magnetic field around the wire.
+480000	482000	We can see that using some compasses.
+482000	487000	We use this to build electromagnets, and it's also used to drive electric motors.
+487000	490000	So how far do electrons move?
+490000	494000	Well, let's assume a current of one amp is flowing through this wire.
+494000	500000	We can calculate the drift speed, which is less than 0.1 millimetres per second,
+500000	505000	which means it would take a very long time to travel this small distance.
+505000	508000	But when I flip the switch, the light turns on.
+508000	511000	So how can electrons travel so slowly?
+511000	513000	If you imagine, these are electrons.
+513000	519000	When we move an electron at one end, its influence travels much further and faster.
+519000	523000	In the wire, we have an initial pulse of electric and magnetic fields
+523000	527000	propagating down the wire at close to the speed of light.
+527000	532000	Then an electric field causes the electrons to drift because of the surface charges,
+532000	534000	and we'll see that in just a moment.
+534000	537000	If I take one metre of this resistive wire,
+537000	541000	the resistance gradually increases along the length of the wire.
+541000	544000	By the way, this is different to standard copper wire.
+544000	549000	We use it in things like toasters because the large resistance creates heat.
+549000	552000	Copper wires have almost no resistance.
+552000	558000	If we apply 10 volts across the ends, the voltage gradually reduces along the wire,
+558000	561000	but the current is the same at each point.
+561000	566000	That's because the magnitude of the electric field inside the wires is the same.
+566000	570000	So something is happening when we connect the wire to the battery.
+570000	573000	The battery contains a mixture of materials,
+573000	577000	specifically selected because they produce a chemical reaction
+577000	582000	which absorbs electrons on one side and ejects electrons on the other side.
+582000	588000	Imagine that the chemical reaction pulls in an electron and forces it to one end.
+588000	591000	Each time this happens, the electric field grows
+591000	594000	and makes it harder for another electron to move across.
+594000	599000	But the chemical reaction force is so strong that it keeps moving them
+599000	603000	until the forces become equal and then it stops.
+603000	607000	If an electron leaves, the forces are unbalanced,
+607000	613000	so the chemical reaction forces another electron across to restore and maintain that balance.
+613000	618000	For me to move these magnets towards each other requires energy.
+618000	620000	They want to repel.
+620000	626000	For the chemical reaction to move this electron against the electric field also requires energy.
+626000	632000	For every coulomb of charge moved, it requires 1.5 joules of energy.
+632000	635000	That is our voltage, our electromotive force.
+635000	639000	This is the pressure the battery can provide.
+639000	643000	Other chemical reactions can provide different voltages.
+643000	645000	So, due to the chemical reaction,
+645000	650000	we therefore have a build-up of negatively charged electrons on one side
+650000	653000	and the other side has a shortage of electrons,
+653000	657000	giving us effectively a positive and negative terminal.
+657000	662000	This charge at the ends of the battery is going to create its own electric field.
+662000	666000	Remember, our piece of resistive wire has a neutral charge inside
+666000	669000	because of the balance of protons and electrons.
+669000	673000	No electric field exists and so no current flows.
+673000	675000	But when connected across a battery,
+675000	680000	the battery pushes electrons into one end and pulls them out of the other.
+680000	686000	So the build-up of charge at these terminals needs to transition from negative to positive
+686000	691000	along the length of this resistive wire, which forms a gradient of charge.
+691000	693000	The charge is on the surface of the wire.
+693000	695000	We can think of it like a ring.
+695000	698000	There are regions with higher concentrations near the battery,
+698000	700000	lower regions elsewhere,
+700000	704000	and a transition point where it flips from negative to positive.
+704000	707000	Imagine we took a disk of copper.
+707000	710000	The protons and mobile electrons are balanced.
+710000	713000	But if we added some electrons to the centre,
+713000	718000	they repel the other electrons away and they can only go as far as the surface.
+718000	721000	The charge at the centre remains balanced,
+721000	725000	so the excess charge must accumulate at the surface.
+725000	728000	If we remove some electrons from the centre,
+728000	730000	the remaining electrons have more space
+730000	734000	and they expose some of the positive charge of the protons.
+734000	738000	This effectively gives us a positively charged ring.
+738000	743000	So at the transition point, we have a positive and negatively charged ring.
+743000	748000	And on the sides, we just have two rings which are both negative or both positive,
+748000	751000	but one is slightly less charged than the other.
+751000	754000	Whenever we have a difference in charge,
+754000	759000	we have an electric field which points from the more positive to the negative.
+759000	765000	So an electron in this field will be forced towards the less negatively charged region.
+765000	770000	If you imagine it takes energy to force these repelling charges together,
+770000	773000	the energy is stored in the field between them.
+773000	776000	We can use this to move other charges.
+776000	781000	The gradient of charge creates an electric field around the entire circuit
+781000	783000	which forces the electrons to move.
+783000	787000	The energy is stored in the charge around the wires.
+787000	791000	This resistive wire is the same diameter and the same material
+791000	793000	and the current is the same at each point.
+793000	798000	So the magnitude of the electric field must also be the same,
+798000	801000	which is caused by the surface charges.
+801000	805000	In a normal circuit, the wires have almost no resistance
+805000	809000	and they are relatively thick compared to the thin wire of the lamp.
+809000	812000	The electrons are very easy to move through the copper wire,
+812000	816000	but it's very hard to move them through the thin lamp filament.
+816000	821000	So the surface charges mostly accumulate at the battery terminals
+821000	826000	and either side of the lamp filament with very little gradient needed along the copper wire.
+826000	832000	Using a multimeter, we can see nearly the full battery voltage across the lamp
+832000	835000	with only a small voltage drop along the wire.
+835000	838000	If you think about water passing through a hose,
+838000	843000	when we place our thumb over the end, we reduce the cross-sectional area
+843000	846000	so the water flows faster through this part,
+846000	852000	even though the same quantity of water flows before and after this point.
+852000	856000	The same must happen with electrons in the filament of the lamp.
+856000	861000	The electric field is stronger because of the steeper surface charge gradient
+861000	864000	and that causes a higher drift velocity.
+864000	869000	But the same quantity of electrons move, so we have the same current.
+869000	873000	We can look at the math behind that in my course where I have more time to explain this.
+873000	876000	Links down below for that if you're interested.
+876000	880000	But these electrons are going to collide with atoms in the filament
+880000	884000	and transfer their kinetic energy into the lattice.
+884000	889000	It's very difficult for the electrons to flow through, so it keeps happening.
+889000	893000	The electrons slow down, but the electric field keeps forcing them to move
+893000	895000	and they collide again and again.
+895000	899000	With each collision, the filament becomes hotter and hotter
+899000	904000	and eventually it becomes so hot that it emits visible light.
+904000	909000	Now, the circuit typically has a switch to control when current can flow through the lamp.
+909000	914000	The battery is usually already inserted and the switch is on the positive side.
+914000	918000	That means that this section becomes negatively charged
+918000	921000	and this section becomes positively charged.
+921000	927000	So we have an electric field around the wire, but not in the wire, so no current will flow.
+927000	931000	When the switch closes, some very complex interactions happen
+931000	935000	within a fraction of a second before the light fully turns on.
+935000	938000	I'm going to briefly explain what happens.
+938000	944000	When the switch closes, the charges along the face of the switch will meet and cancel out,
+944000	948000	leaving just the surface charge rings with strong opposite charges.
+948000	952000	This creates an electric field which moves an electron.
+952000	957000	As the electron approaches the positive ring, that ring becomes slightly less positive
+957000	961000	and the negative ring becomes slightly less negative.
+961000	965000	Electrons are starting to move, so a magnetic field is developing
+965000	969000	and the change in surface charge creates an electric field.
+969000	973000	The disturbance affects the immediate neighbouring sections,
+973000	979000	so the electric and magnetic fields travel like a wave down the wire in both directions,
+979000	984000	but other sections of the circuit are unaware of this change at this moment.
+984000	987000	The electric field reaches out across the gap
+987000	991000	and influences the surface charges elsewhere in the circuit,
+991000	995000	creating small disturbance waves and a tiny current here too.
+995000	1001000	As these waves move along the wire, they will hit parts which cause partial reflection waves.
+1001000	1003000	These waves interact with other waves
+1003000	1008000	and they help to establish the gradient of surface charges in the electric fields
+1008000	1012000	which stabilises the circuit and the light eventually illuminates
+1012000	1015000	with a constant current flowing everywhere in the circuit.
+1015000	1018000	All of this happens the moment we flip the switch.
+1018000	1024000	The electrons move such a small distance that they can't carry the energy from the battery.
+1024000	1029000	It's the electric field in the wire that accelerates them to deliver the energy where needed
+1029000	1033000	and this electric field is due to the surface charges along the wire.
+1033000	1038000	It can be difficult to understand electrical engineering topics and the math behind them,
+1038000	1041000	but our sponsor Brilliant is where you learn by doing.
+1041000	1046000	There's so many new courses, but I really enjoyed their new vectors course.
+1046000	1050000	The graphics and interactions just made it so easy to visualise each step
+1050000	1053000	and there was extra help if I needed it.
+1053000	1058000	Brilliant has thousands of interactive lessons in math, data analysis, programming
+1058000	1063000	and AI, all the skills you need to become a brilliant engineer.
+1063000	1065000	They even have an app for on-the-go learning,
+1065000	1071000	making it easy to build your critical thinking skills through problem solving, not memorising.
+1071000	1076000	Each lesson is filled with hands-on problem solving that lets you play with concepts.
+1076000	1083000	I think you'll enjoy this too, so you can try everything Brilliant has to offer for free for 30 days.
+1083000	1089000	Just visit brilliant.org forward slash the engineering mindset or you can scan the QR code.
+1089000	1093000	You'll also get 20% off an annual premium subscription.
+1093000	1095000	Do check them out. Links down below.
+1095000	1101000	Hey, I'd just like to give a huge shout out to our incredible Patreon and channel members.
+1101000	1104000	Thank you so much for supporting us.
+1104000	1110000	And if you'd like to see your name here, along with priority access to our content and behind the scenes footage,
+1110000	1113000	links down below for how to join.
